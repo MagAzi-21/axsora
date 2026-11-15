@@ -16,7 +16,7 @@ export function AboutSection() {
           </h2>
           <p className="mt-4 sm:mt-6 text-lg sm:text-xl text-zinc-800 dark:text-zinc-300 font-normal leading-relaxed">
             We help restaurants replace clunky paper menus with something fast,
-            visual, and easy to update anytime.
+            visual and easy to update anytime.
           </p>
         </div>
 
@@ -92,14 +92,14 @@ export function AboutSection() {
           </div>
         </div>
 
-        {/* Clean Standalone Link */}
+        {/* Clean Standalone Link in Primary Brand Color */}
         <div className="mt-14 sm:mt-18">
           <Link
             href="/signup"
-            className="group inline-flex items-center gap-2 text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-50 underline underline-offset-4 hover:text-[#F05423] dark:hover:text-[#F05423] transition-colors"
+            className="group inline-flex items-center gap-2 text-xl sm:text-2xl font-bold text-[#F05423] underline underline-offset-4 hover:text-[#DE4414] transition-colors"
           >
             <span>Take Your First Step Today</span>
-            <ArrowUpRight className="w-6 h-6 stroke-[3] transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+            <ArrowUpRight className="w-6 h-6 stroke-[3] text-[#F05423] group-hover:text-[#DE4414] transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
           </Link>
         </div>
       </div>

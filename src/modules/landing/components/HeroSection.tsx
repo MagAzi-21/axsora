@@ -6,9 +6,9 @@ import { Button } from "@/shared/ui/button";
 export function HeroSection() {
   return (
     <section className="w-full bg-white dark:bg-black transition-colors">
-      <div className="w-full grid grid-cols-1 lg:grid-cols-2 min-h-[calc(100vh-80px)]">
+      <div className="w-full flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
         {/* Left Column: Headline, Copy, CTAs */}
-        <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24 border-b lg:border-b-0 lg:border-r border-zinc-200 dark:border-zinc-800">
+        <div className="flex-1 flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24 border-b lg:border-b-0 lg:border-r border-zinc-200 dark:border-zinc-800">
           <div className="max-w-xl">
             <h1 className="tracking-tight text-zinc-900 dark:text-zinc-50">
               <span className="block text-4xl sm:text-5xl lg:text-6xl font-light text-zinc-900 dark:text-zinc-100 leading-tight">
@@ -45,9 +45,9 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Right Column: Hero Image */}
-        <div className="flex items-center justify-center p-6 sm:p-10 lg:p-14 bg-zinc-50/40 dark:bg-zinc-950/40">
-          <div className="w-full max-w-2xl overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 shadow-sm bg-white dark:bg-zinc-900">
+        {/* Right Column: Hero Image - starts directly at the vertical dividing line */}
+        <div className="flex items-center justify-start py-8 sm:py-12 lg:py-16 pl-0 pr-6 sm:pr-10 lg:pr-16 lg:w-[48%] xl:w-[46%] 2xl:w-[44%]">
+          <div className="w-full overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 shadow-sm bg-white dark:bg-zinc-900">
             <Image
               src="/hero-img.jpg"
               alt="Restaurant guests scanning Axsora digital QR code menu with a smartphone"
