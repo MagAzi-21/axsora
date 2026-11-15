@@ -11,10 +11,10 @@ export function HeroSection() {
         <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24 border-b lg:border-b-0 lg:border-r border-zinc-200 dark:border-zinc-800">
           <div className="max-w-xl">
             <h1 className="tracking-tight text-zinc-900 dark:text-zinc-50">
-              <span className="block text-5xl sm:text-6xl lg:text-7xl font-normal leading-tight">
+              <span className="block text-4xl sm:text-5xl lg:text-6xl font-light text-zinc-900 dark:text-zinc-100 leading-tight">
                 Welcome to
               </span>
-              <span className="block text-6xl sm:text-7xl lg:text-8xl font-black text-[#F05423] leading-none mt-2">
+              <span className="block text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-bold text-[#F05423] leading-none mt-1 sm:mt-2 tracking-tight">
                 Axsora
               </span>
             </h1>
