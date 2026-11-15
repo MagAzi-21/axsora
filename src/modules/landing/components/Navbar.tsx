@@ -8,17 +8,18 @@ import { Button } from "@/shared/ui/button";
 
 function subscribe(callback: () => void) {
   if (typeof window === "undefined") return () => {};
+  window.addEventListener("axsora-theme-change", callback);
   const media = window.matchMedia("(prefers-color-scheme: dark)");
   media.addEventListener("change", callback);
-  return () => media.removeEventListener("change", callback);
+  return () => {
+    window.removeEventListener("axsora-theme-change", callback);
+    media.removeEventListener("change", callback);
+  };
 }
 
 function getSnapshot(): boolean {
   if (typeof document === "undefined") return false;
-  return (
-    document.documentElement.classList.contains("dark") ||
-    window.matchMedia("(prefers-color-scheme: dark)").matches
-  );
+  return document.documentElement.classList.contains("dark");
 }
 
 function getServerSnapshot(): boolean {
@@ -32,9 +33,12 @@ export function Navbar() {
     const isCurrentlyDark = document.documentElement.classList.contains("dark");
     if (isCurrentlyDark) {
       document.documentElement.classList.remove("dark");
+      localStorage.setItem("axsora-theme", "light");
     } else {
       document.documentElement.classList.add("dark");
+      localStorage.setItem("axsora-theme", "dark");
     }
+    window.dispatchEvent(new Event("axsora-theme-change"));
   };
 
   return (
@@ -73,13 +77,13 @@ export function Navbar() {
             variant="ghost"
             size="icon"
             onClick={toggleDarkMode}
-            aria-label="Toggle dark mode"
+            aria-label="Toggle theme"
             className="text-zinc-900 dark:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full w-9 h-9"
           >
             {isDark ? (
-              <Sun className="w-5 h-5" />
+              <Sun className="w-5 h-5 text-zinc-100" />
             ) : (
-              <Moon className="w-5 h-5 stroke-[2]" />
+              <Moon className="w-5 h-5 text-zinc-900 stroke-[2]" />
             )}
           </Button>
         </div>
