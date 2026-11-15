@@ -1,5 +1,6 @@
 import { Navbar } from "./Navbar";
 import { HeroSection } from "./HeroSection";
+import { AboutSection } from "./AboutSection";
 
 export function LandingPage() {
   return (
@@ -7,6 +8,7 @@ export function LandingPage() {
       <Navbar />
       <main className="flex-1">
         <HeroSection />
+        <AboutSection />
       </main>
     </div>
   );
