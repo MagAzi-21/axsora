@@ -20,10 +20,9 @@ export function AboutSection() {
           </p>
         </div>
 
-        {/* Continuous Border Grid */}
+        {/* Continuous Border Grid Box for the 3 Features */}
         <div className="w-full border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-black">
-          {/* Row 1: The 3 Features in Grid Cells */}
-          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-zinc-200 dark:divide-zinc-800 border-b border-zinc-200 dark:border-zinc-800">
+          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-zinc-200 dark:divide-zinc-800">
             {/* Cell 1: Scan instantly */}
             <div className="p-8 sm:p-10 lg:p-12 flex flex-col justify-between hover:bg-zinc-50/60 dark:hover:bg-zinc-900/40 transition-colors">
               <div>
@@ -91,16 +90,16 @@ export function AboutSection() {
               </div>
             </div>
           </div>
+        </div>
 
-          {/* Row 2: Full-Line Link Box */}
+        {/* Clean Standalone Link */}
+        <div className="mt-14 sm:mt-18">
           <Link
             href="/signup"
-            className="group flex items-center justify-between w-full p-8 sm:p-10 lg:p-12 hover:bg-zinc-50/80 dark:hover:bg-zinc-900/50 transition-colors"
+            className="group inline-flex items-center gap-2 text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-50 underline underline-offset-4 hover:text-[#F05423] dark:hover:text-[#F05423] transition-colors"
           >
-            <span className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-50 underline underline-offset-4 group-hover:text-[#F05423] dark:group-hover:text-[#F05423] transition-colors">
-              Take Your First Step Today
-            </span>
-            <ArrowUpRight className="w-7 h-7 sm:w-8 sm:h-8 stroke-[2.5] text-zinc-900 dark:text-zinc-50 group-hover:text-[#F05423] dark:group-hover:text-[#F05423] transition-transform group-hover:translate-x-1.5 group-hover:-translate-y-1.5" />
+            <span>Take Your First Step Today</span>
+            <ArrowUpRight className="w-6 h-6 stroke-[3] transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
           </Link>
         </div>
       </div>
