@@ -20,7 +20,7 @@ export function HeroSection() {
             </h1>
 
             <p className="mt-8 text-lg sm:text-xl text-zinc-800 dark:text-zinc-300 font-normal leading-relaxed">
-              A Digital menu where one scan shows your dishes clearly on any phone
+              A digital menu where one scan shows your dishes clearly on any phone
               and you can edit prices anytime.
             </p>
 
@@ -45,12 +45,12 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Right Column: Hero Image - starts directly at the vertical dividing line */}
-        <div className="flex items-center justify-start py-8 sm:py-12 lg:py-16 pl-0 pr-6 sm:pr-10 lg:pr-16 lg:w-[48%] xl:w-[46%] 2xl:w-[44%]">
+        {/* Right Column: Hero Image - centered on mobile, starts at vertical dividing line on desktop */}
+        <div className="flex items-center justify-center lg:justify-start py-8 sm:py-12 lg:py-16 px-6 sm:px-10 lg:pl-0 lg:pr-16 lg:w-[48%] xl:w-[46%] 2xl:w-[44%]">
           <div className="w-full overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 shadow-sm bg-white dark:bg-zinc-900">
             <Image
-              src="/hero-img.jpg"
-              alt="Restaurant guests scanning Axsora digital QR code menu with a smartphone"
+              src="/ui/axsora-hero.jpg"
+              alt="Restaurant table with Axsora digital QR menu stand and guest viewing menu on smartphone"
               width={1400}
               height={900}
               priority
